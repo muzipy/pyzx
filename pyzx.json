@@ -2,324 +2,13 @@
  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/xbpq.jar",
  "sites": [
   {
-   "key": "py_v4k",
-   "name": "4K影院",
+   "key": "douban",
+   "name": "🎬 豆瓣·推荐",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/v4k.py",
+   "api": "csp_Douban",
    "searchable": 1,
    "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_v6080",
-   "name": "6080影视",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/v6080.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_v66",
-   "name": "66大片网",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/v66.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_yiqi",
-   "name": "一起影视",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/yiqi.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_yunduo",
-   "name": "云朵视频",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/yunduo.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_tudao",
-   "name": "兔岛影院",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/tudao.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_bajie",
-   "name": "八戒影视",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/bajie.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_gongqingchun",
-   "name": "共青春",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/gongqingchun.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_changzhang",
-   "name": "厂长资源",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/changzhang.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_duoduo",
-   "name": "多多影视",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/duoduo.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_shanshui",
-   "name": "山水影视",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/shanshui.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_shouji",
-   "name": "手机影院",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/shouji.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_souju",
-   "name": "搜剧AI",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/souju.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_zhizhi",
-   "name": "枝枝影视",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/zhizhi.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_fengye",
-   "name": "枫叶影院",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/fengye.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_dianyingyunji",
-   "name": "电影云集",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/dianyingyunji.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_dytt",
-   "name": "电影天堂",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/dytt.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_baiyang",
-   "name": "白洋影院",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/baiyang.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_kanju",
-   "name": "看剧AI",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/kanju.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_diqi",
-   "name": "第七影院",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/diqi.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_dijiu",
-   "name": "第九短剧",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/dijiu.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_diekawang",
-   "name": "蝶卡影视",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/diekawang.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_daishu",
-   "name": "袋鼠影视",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/daishu.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_qingniu",
-   "name": "青牛影视",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/qingniu.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_qingwa",
-   "name": "青蛙影视",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/qingwa.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_fandazi",
-   "name": "饭搭子影视",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/fandazi.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_dusheduanju",
-   "name": "毒舌短剧",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/dusheduanju.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_hema",
-   "name": "河马剧场",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/hema.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_hema2",
-   "name": "河马短剧",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/hema2.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_duanjudaquan",
-   "name": "短剧大全",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/duanjudaquan.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_duanjubashi",
-   "name": "短剧巴士",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/duanjubashi.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
-  },
-  {
-   "key": "py_hongguo",
-   "name": "红果短剧",
-   "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/muzipy/pyzx@main/hongguo.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "timeout": 60
+   "filterable": 1
   },
   {
    "key": "ty",
@@ -484,13 +173,324 @@
    "filterable": 1
   },
   {
-   "key": "douban",
-   "name": "🎬 豆瓣·推荐",
+   "key": "py_v4k",
+   "name": "4K影院",
    "type": 3,
-   "api": "csp_Douban",
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/v4k.py",
    "searchable": 1,
    "quickSearch": 1,
-   "filterable": 1
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_v6080",
+   "name": "6080影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/v6080.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_v66",
+   "name": "66大片网",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/v66.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_yiqi",
+   "name": "一起影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/yiqi.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_yunduo",
+   "name": "云朵视频",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/yunduo.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_tudao",
+   "name": "兔岛影院",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/tudao.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_bajie",
+   "name": "八戒影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/bajie.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_gongqingchun",
+   "name": "共青春",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/gongqingchun.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_changzhang",
+   "name": "厂长资源",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/changzhang.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_duoduo",
+   "name": "多多影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/duoduo.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_shanshui",
+   "name": "山水影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/shanshui.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_shouji",
+   "name": "手机影院",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/shouji.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_souju",
+   "name": "搜剧AI",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/souju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_zhizhi",
+   "name": "枝枝影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/zhizhi.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_fengye",
+   "name": "枫叶影院",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/fengye.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_dianyingyunji",
+   "name": "电影云集",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/dianyingyunji.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_dytt",
+   "name": "电影天堂",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/dytt.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_baiyang",
+   "name": "白洋影院",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/baiyang.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_kanju",
+   "name": "看剧AI",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/kanju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_diqi",
+   "name": "第七影院",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/diqi.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_dijiu",
+   "name": "第九短剧",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/dijiu.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_diekawang",
+   "name": "蝶卡影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/diekawang.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_daishu",
+   "name": "袋鼠影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/daishu.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_qingniu",
+   "name": "青牛影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/qingniu.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_qingwa",
+   "name": "青蛙影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/qingwa.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_fandazi",
+   "name": "饭搭子影视",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/fandazi.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_dusheduanju",
+   "name": "毒舌短剧",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/dusheduanju.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_hema",
+   "name": "河马剧场",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/hema.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_hema2",
+   "name": "河马短剧",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/hema2.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_duanjudaquan",
+   "name": "短剧大全",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/duanjudaquan.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_duanjubashi",
+   "name": "短剧巴士",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/duanjubashi.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
+  },
+  {
+   "key": "py_hongguo",
+   "name": "红果短剧",
+   "type": 3,
+   "api": "https://gh-proxy.com/https://raw.githubusercontent.com/muzipy/pyzx/main/hongguo.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 1,
+   "timeout": 60
   },
   {
    "key": "tjz",
